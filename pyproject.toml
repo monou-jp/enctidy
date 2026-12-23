@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enctidy"
+version = "1.0.0"
+description = "文字コード・改行コード・BOM の混在を見つけて、そろえるツール"
+readme = "README.md"
+requires-python = ">=3.7"
+authors = [{ name = "門王" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://monou-jp.github.io/enctidy/"
+Repository = "https://github.com/monou-jp/enctidy"
+
+[project.scripts]
+enctidy = "enctidy:main"
+
+[tool.setuptools]
+py-modules = ["enctidy"]
