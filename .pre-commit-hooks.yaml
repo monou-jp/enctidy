@@ -1,0 +1,14 @@
+- id: enctidy
+  name: enctidy（文字コード・改行をそろえる）
+  description: UTF-8（BOMなし）・LF にそろえます。控えの ZIP は作りません。
+  entry: enctidy --fix --no-backup --no-color
+  language: python
+  types: [text]
+  exclude: '\.(bat|cmd|ps1|vbs|csv|tsv|log)$'
+- id: enctidy-check
+  name: enctidy（文字コード・改行を調べる）
+  description: UTF-8（BOMなし）・LF にそろっていなければ失敗します。ファイルは変えません。
+  entry: enctidy --no-color
+  language: python
+  types: [text]
+  exclude: '\.(bat|cmd|ps1|vbs|csv|tsv|log)$'

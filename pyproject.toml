@@ -4,19 +4,37 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enctidy"
-version = "1.0.0"
+version = "1.1.0"
 description = "文字コード・改行コード・BOM の混在を見つけて、そろえるツール"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.8"
+license = { text = "BSD-3-Clause" }
 authors = [{ name = "門王" }]
+keywords = ["encoding", "shift_jis", "euc-jp", "utf-8", "newline", "crlf", "bom", "japanese", "mojibake"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: BSD License",
+    "Natural Language :: Japanese",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development",
+    "Topic :: Text Processing",
+    "Topic :: Utilities",
+]
 dependencies = []
 
 [project.urls]
 Homepage = "https://monou-jp.github.io/enctidy/"
 Repository = "https://github.com/monou-jp/enctidy"
+Issues = "https://github.com/monou-jp/enctidy/issues"
+Changelog = "https://github.com/monou-jp/enctidy/blob/main/CHANGELOG.md"
 
 [project.scripts]
-enctidy = "enctidy:main"
+enctidy = "enctidy:run"
 
 [tool.setuptools]
 py-modules = ["enctidy"]

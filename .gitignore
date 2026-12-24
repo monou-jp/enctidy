@@ -1,9 +1,37 @@
+# Python
 __pycache__/
-*.pyc
-.idea/
-.vscode/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+pip-wheel-metadata/
+
+# 仮想環境
 venv/
 .venv/
-dist/
-build/
-*.egg-info/
+env/
+
+# テスト・ツールのキャッシュ
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# エディタ・OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# enctidy が作るもの（試しに実行したとき）
+enctidy_*.zip
+.enctidy-*
